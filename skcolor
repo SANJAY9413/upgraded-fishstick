@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rocky Boss - Premium Predictions</title>
+
+    <!-- ✅ META PIXEL CODE (HEAD MEIN HI RAKHNA HAI) -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', '1254609459652547'); 
+    fbq('track', 'PageView'); // Page open tracking
+    </script>
+
+    <noscript>
+        <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=1254609459652547&ev=PageView&noscript=1"/>
+    </noscript>
+
+    <!-- STYLE SAME -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b0e14;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+        }
+
+        .card {
+            background-color: #161b22;
+            width: 90%;
+            max-width: 400px;
+            border-radius: 25px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0px 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid #30363d;
+        }
+
+        .badge {
+            background-color: #ffb400;
+            color: #000;
+            font-weight: bold;
+            padding: 8px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            font-size: 14px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        .name {
+            font-size: 42px;
+            font-weight: 900;
+            margin: 10px 0;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .sub-title {
+            color: #ffb400;
+            font-size: 14px;
+            letter-spacing: 1.5px;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .stats {
+            text-align: left;
+            margin: 20px auto;
+            width: fit-content;
+        }
+
+        .stat-item {
+            margin: 15px 0;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+        }
+
+        .btn {
+            background-color: #ffb400;
+            color: #161b22;
+            text-decoration: none;
+            padding: 18px 30px;
+            border-radius: 50px;
+            display: block;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 30px;
+        }
+
+        .redirect-text {
+            color: #8b949e;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="badge">🔥 LIVE ASTRO NUMBER TIPS</div>
+        
+        <div class="name">ROCKY<br>BOSS</div>
+        <div class="sub-title">PREMIUM NUMBER PREDICTIONS</div>
+
+        <div class="stats">
+            <div class="stat-item">🏆 Accuracy Rate: <b>99.9%</b></div>
+            <div class="stat-item">⭐ 15+ Years Experience</div>
+            <div class="stat-item">👤 Members Joined: <b>50,000+</b></div>
+            <div class="stat-item">⚡ Trusted by Thousands</div>
+        </div>
+
+        <!-- ✅ BUTTON CLICK TRACKING ADD KIYA -->
+        <a href="https://t.me/+PECex7wm0SNiOGZl" 
+           class="btn"
+           onclick="trackJoin()">
+           JOIN TELEGRAM CHANNEL
+        </a>
+
+        <div class="redirect-text">Redirecting in 5 seconds...</div>
+    </div>
+
+    <script>
+        // ✅ Button click event (IMPORTANT for ads optimization)
+        function trackJoin() {
+            fbq('track', 'Lead'); // ya 'CompleteRegistration' bhi use kar sakte ho
+        }
+
+        // Auto redirect after 5 sec + track
+        setTimeout(function() {
+            fbq('track', 'Lead'); // redirect pe bhi track
+            window.location.href = "https://t.me/+PECex7wm0SNiOGZl";
+        }, 5000);
+    </script>
+
+</body>
+</html>
